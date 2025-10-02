@@ -1,0 +1,51 @@
+Trustify: Fake News Detection System
+Overview
+
+Trustify is a web application designed to detect fake news in real-time. It helps users verify the authenticity of news articles, promoting informed decision-making and reducing misinformation.
+
+Aim
+To build a reliable and efficient fake news detection system without any limits on the range or volume of news sources it can analyze.
+
+Technologies Used
+Frontend: Next.js
+Backend: Node.js
+UI: Tailwind CSS
+Database: MySQL
+Language: TypeScript
+
+Fake News Detection: Gemini API
+
+Key Features
+Real-time fake news detection
+Scalable system for multiple news sources and topics
+User-friendly interface
+Secure and efficient data management
+
+Project Description
+Trustify is a full-stack application that combines modern web technologies with advanced fake news detection. The Gemini API handles the detection logic without limits, while MySQL stores data securely. The frontend ensures a responsive and easy-to-use experience, and TypeScript maintains code quality.
+
+Installation & Setup
+
+Clone the repository:
+git clone https://github.com/your-username/trustify.git
+cd trustify
+
+Install dependencies:
+npm install
+
+Configure environment variables in a .env file:
+
+DATABASE_URL=your_mysql_connection_string
+GEMINI_API_KEY=your_gemini_api_key
+
+
+Run the application:
+npm run dev
+
+Open http://localhost:3000
+ in your browser.
+
+Future Improvements
+Add analytics and insights on fake news trends
+Create a browser extension for real-time detection
+Develop a mobile app version
